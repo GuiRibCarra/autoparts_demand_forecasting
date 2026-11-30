@@ -1,0 +1,25 @@
+﻿categoria,modelo,MAE,WAPE (%)
+Acessórios,Sazonal,23.0,4.83
+Acessórios,Random Forest,19.41,4.07
+Acessórios,Gradient Boosting,18.97,3.98
+Arrefecimento,Sazonal,26.17,5.41
+Arrefecimento,Random Forest,25.17,5.2
+Arrefecimento,Gradient Boosting,25.44,5.26
+Elétrica,Sazonal,20.0,4.44
+Elétrica,Random Forest,12.25,2.72
+Elétrica,Gradient Boosting,16.25,3.61
+Filtros e Lubrificantes,Sazonal,15.83,3.23
+Filtros e Lubrificantes,Random Forest,14.16,2.89
+Filtros e Lubrificantes,Gradient Boosting,18.46,3.76
+Freios,Sazonal,22.17,6.38
+Freios,Random Forest,25.4,7.3
+Freios,Gradient Boosting,23.85,6.86
+Motor,Sazonal,12.67,3.34
+Motor,Random Forest,18.07,4.77
+Motor,Gradient Boosting,19.68,5.19
+Suspensão e Direção,Sazonal,24.33,4.58
+Suspensão e Direção,Random Forest,21.83,4.11
+Suspensão e Direção,Gradient Boosting,24.87,4.68
+Transmissão,Sazonal,18.67,3.52
+Transmissão,Random Forest,15.91,3.0
+Transmissão,Gradient Boosting,9.58,1.81

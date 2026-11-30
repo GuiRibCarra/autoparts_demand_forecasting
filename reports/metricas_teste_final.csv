@@ -1,0 +1,3 @@
+﻿Modelo,MAE,RMSE,WAPE (%)
+Sazonal (12 meses),28.27,34.37,5.74
+Random Forest,26.22,34.36,5.32

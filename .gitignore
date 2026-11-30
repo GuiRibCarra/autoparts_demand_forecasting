@@ -1,0 +1,23 @@
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Configuracoes de IDE
+.idea/
+.vscode/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporarios
+*.log
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

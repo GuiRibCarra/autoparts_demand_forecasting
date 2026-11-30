@@ -1,0 +1,289 @@
+﻿mes,categoria,unidades_vendidas
+2023-01-01,Acessórios,385
+2023-02-01,Acessórios,458
+2023-03-01,Acessórios,467
+2023-04-01,Acessórios,501
+2023-05-01,Acessórios,473
+2023-06-01,Acessórios,484
+2023-07-01,Acessórios,562
+2023-08-01,Acessórios,482
+2023-09-01,Acessórios,478
+2023-10-01,Acessórios,494
+2023-11-01,Acessórios,559
+2023-12-01,Acessórios,448
+2024-01-01,Acessórios,435
+2024-02-01,Acessórios,446
+2024-03-01,Acessórios,506
+2024-04-01,Acessórios,521
+2024-05-01,Acessórios,505
+2024-06-01,Acessórios,479
+2024-07-01,Acessórios,484
+2024-08-01,Acessórios,511
+2024-09-01,Acessórios,462
+2024-10-01,Acessórios,513
+2024-11-01,Acessórios,528
+2024-12-01,Acessórios,450
+2025-01-01,Acessórios,433
+2025-02-01,Acessórios,445
+2025-03-01,Acessórios,452
+2025-04-01,Acessórios,493
+2025-05-01,Acessórios,507
+2025-06-01,Acessórios,530
+2025-07-01,Acessórios,531
+2025-08-01,Acessórios,544
+2025-09-01,Acessórios,505
+2025-10-01,Acessórios,500
+2025-11-01,Acessórios,540
+2025-12-01,Acessórios,460
+2023-01-01,Arrefecimento,424
+2023-02-01,Arrefecimento,455
+2023-03-01,Arrefecimento,454
+2023-04-01,Arrefecimento,442
+2023-05-01,Arrefecimento,469
+2023-06-01,Arrefecimento,482
+2023-07-01,Arrefecimento,462
+2023-08-01,Arrefecimento,477
+2023-09-01,Arrefecimento,475
+2023-10-01,Arrefecimento,510
+2023-11-01,Arrefecimento,523
+2023-12-01,Arrefecimento,421
+2024-01-01,Arrefecimento,431
+2024-02-01,Arrefecimento,439
+2024-03-01,Arrefecimento,473
+2024-04-01,Arrefecimento,440
+2024-05-01,Arrefecimento,502
+2024-06-01,Arrefecimento,481
+2024-07-01,Arrefecimento,488
+2024-08-01,Arrefecimento,463
+2024-09-01,Arrefecimento,481
+2024-10-01,Arrefecimento,491
+2024-11-01,Arrefecimento,547
+2024-12-01,Arrefecimento,437
+2025-01-01,Arrefecimento,421
+2025-02-01,Arrefecimento,458
+2025-03-01,Arrefecimento,504
+2025-04-01,Arrefecimento,480
+2025-05-01,Arrefecimento,520
+2025-06-01,Arrefecimento,520
+2025-07-01,Arrefecimento,529
+2025-08-01,Arrefecimento,470
+2025-09-01,Arrefecimento,487
+2025-10-01,Arrefecimento,492
+2025-11-01,Arrefecimento,489
+2025-12-01,Arrefecimento,438
+2023-01-01,Elétrica,402
+2023-02-01,Elétrica,445
+2023-03-01,Elétrica,487
+2023-04-01,Elétrica,471
+2023-05-01,Elétrica,460
+2023-06-01,Elétrica,459
+2023-07-01,Elétrica,512
+2023-08-01,Elétrica,480
+2023-09-01,Elétrica,495
+2023-10-01,Elétrica,462
+2023-11-01,Elétrica,480
+2023-12-01,Elétrica,444
+2024-01-01,Elétrica,392
+2024-02-01,Elétrica,457
+2024-03-01,Elétrica,412
+2024-04-01,Elétrica,437
+2024-05-01,Elétrica,456
+2024-06-01,Elétrica,464
+2024-07-01,Elétrica,456
+2024-08-01,Elétrica,465
+2024-09-01,Elétrica,454
+2024-10-01,Elétrica,476
+2024-11-01,Elétrica,498
+2024-12-01,Elétrica,432
+2025-01-01,Elétrica,411
+2025-02-01,Elétrica,445
+2025-03-01,Elétrica,455
+2025-04-01,Elétrica,461
+2025-05-01,Elétrica,471
+2025-06-01,Elétrica,457
+2025-07-01,Elétrica,489
+2025-08-01,Elétrica,496
+2025-09-01,Elétrica,473
+2025-10-01,Elétrica,494
+2025-11-01,Elétrica,551
+2025-12-01,Elétrica,428
+2023-01-01,Filtros e Lubrificantes,447
+2023-02-01,Filtros e Lubrificantes,469
+2023-03-01,Filtros e Lubrificantes,494
+2023-04-01,Filtros e Lubrificantes,521
+2023-05-01,Filtros e Lubrificantes,502
+2023-06-01,Filtros e Lubrificantes,553
+2023-07-01,Filtros e Lubrificantes,525
+2023-08-01,Filtros e Lubrificantes,522
+2023-09-01,Filtros e Lubrificantes,518
+2023-10-01,Filtros e Lubrificantes,510
+2023-11-01,Filtros e Lubrificantes,535
+2023-12-01,Filtros e Lubrificantes,440
+2024-01-01,Filtros e Lubrificantes,441
+2024-02-01,Filtros e Lubrificantes,453
+2024-03-01,Filtros e Lubrificantes,499
+2024-04-01,Filtros e Lubrificantes,493
+2024-05-01,Filtros e Lubrificantes,500
+2024-06-01,Filtros e Lubrificantes,549
+2024-07-01,Filtros e Lubrificantes,506
+2024-08-01,Filtros e Lubrificantes,556
+2024-09-01,Filtros e Lubrificantes,498
+2024-10-01,Filtros e Lubrificantes,484
+2024-11-01,Filtros e Lubrificantes,567
+2024-12-01,Filtros e Lubrificantes,476
+2025-01-01,Filtros e Lubrificantes,432
+2025-02-01,Filtros e Lubrificantes,472
+2025-03-01,Filtros e Lubrificantes,510
+2025-04-01,Filtros e Lubrificantes,515
+2025-05-01,Filtros e Lubrificantes,489
+2025-06-01,Filtros e Lubrificantes,526
+2025-07-01,Filtros e Lubrificantes,539
+2025-08-01,Filtros e Lubrificantes,482
+2025-09-01,Filtros e Lubrificantes,499
+2025-10-01,Filtros e Lubrificantes,553
+2025-11-01,Filtros e Lubrificantes,512
+2025-12-01,Filtros e Lubrificantes,477
+2023-01-01,Freios,287
+2023-02-01,Freios,324
+2023-03-01,Freios,324
+2023-04-01,Freios,332
+2023-05-01,Freios,356
+2023-06-01,Freios,335
+2023-07-01,Freios,378
+2023-08-01,Freios,346
+2023-09-01,Freios,347
+2023-10-01,Freios,338
+2023-11-01,Freios,367
+2023-12-01,Freios,304
+2024-01-01,Freios,316
+2024-02-01,Freios,336
+2024-03-01,Freios,347
+2024-04-01,Freios,326
+2024-05-01,Freios,364
+2024-06-01,Freios,328
+2024-07-01,Freios,381
+2024-08-01,Freios,313
+2024-09-01,Freios,335
+2024-10-01,Freios,356
+2024-11-01,Freios,360
+2024-12-01,Freios,277
+2025-01-01,Freios,313
+2025-02-01,Freios,332
+2025-03-01,Freios,374
+2025-04-01,Freios,346
+2025-05-01,Freios,339
+2025-06-01,Freios,382
+2025-07-01,Freios,402
+2025-08-01,Freios,367
+2025-09-01,Freios,348
+2025-10-01,Freios,420
+2025-11-01,Freios,346
+2025-12-01,Freios,319
+2023-01-01,Motor,326
+2023-02-01,Motor,354
+2023-03-01,Motor,387
+2023-04-01,Motor,364
+2023-05-01,Motor,381
+2023-06-01,Motor,375
+2023-07-01,Motor,415
+2023-08-01,Motor,374
+2023-09-01,Motor,373
+2023-10-01,Motor,419
+2023-11-01,Motor,436
+2023-12-01,Motor,352
+2024-01-01,Motor,364
+2024-02-01,Motor,341
+2024-03-01,Motor,386
+2024-04-01,Motor,393
+2024-05-01,Motor,394
+2024-06-01,Motor,388
+2024-07-01,Motor,437
+2024-08-01,Motor,418
+2024-09-01,Motor,391
+2024-10-01,Motor,429
+2024-11-01,Motor,437
+2024-12-01,Motor,344
+2025-01-01,Motor,336
+2025-02-01,Motor,347
+2025-03-01,Motor,385
+2025-04-01,Motor,388
+2025-05-01,Motor,428
+2025-06-01,Motor,390
+2025-07-01,Motor,456
+2025-08-01,Motor,400
+2025-09-01,Motor,410
+2025-10-01,Motor,406
+2025-11-01,Motor,411
+2025-12-01,Motor,364
+2023-01-01,Suspensão e Direção,469
+2023-02-01,Suspensão e Direção,524
+2023-03-01,Suspensão e Direção,539
+2023-04-01,Suspensão e Direção,545
+2023-05-01,Suspensão e Direção,511
+2023-06-01,Suspensão e Direção,549
+2023-07-01,Suspensão e Direção,595
+2023-08-01,Suspensão e Direção,563
+2023-09-01,Suspensão e Direção,547
+2023-10-01,Suspensão e Direção,603
+2023-11-01,Suspensão e Direção,617
+2023-12-01,Suspensão e Direção,492
+2024-01-01,Suspensão e Direção,505
+2024-02-01,Suspensão e Direção,528
+2024-03-01,Suspensão e Direção,527
+2024-04-01,Suspensão e Direção,536
+2024-05-01,Suspensão e Direção,594
+2024-06-01,Suspensão e Direção,603
+2024-07-01,Suspensão e Direção,568
+2024-08-01,Suspensão e Direção,588
+2024-09-01,Suspensão e Direção,590
+2024-10-01,Suspensão e Direção,584
+2024-11-01,Suspensão e Direção,651
+2024-12-01,Suspensão e Direção,494
+2025-01-01,Suspensão e Direção,459
+2025-02-01,Suspensão e Direção,529
+2025-03-01,Suspensão e Direção,545
+2025-04-01,Suspensão e Direção,532
+2025-05-01,Suspensão e Direção,566
+2025-06-01,Suspensão e Direção,554
+2025-07-01,Suspensão e Direção,534
+2025-08-01,Suspensão e Direção,563
+2025-09-01,Suspensão e Direção,579
+2025-10-01,Suspensão e Direção,620
+2025-11-01,Suspensão e Direção,699
+2025-12-01,Suspensão e Direção,536
+2023-01-01,Transmissão,440
+2023-02-01,Transmissão,503
+2023-03-01,Transmissão,545
+2023-04-01,Transmissão,517
+2023-05-01,Transmissão,555
+2023-06-01,Transmissão,573
+2023-07-01,Transmissão,537
+2023-08-01,Transmissão,519
+2023-09-01,Transmissão,525
+2023-10-01,Transmissão,577
+2023-11-01,Transmissão,582
+2023-12-01,Transmissão,469
+2024-01-01,Transmissão,458
+2024-02-01,Transmissão,515
+2024-03-01,Transmissão,575
+2024-04-01,Transmissão,488
+2024-05-01,Transmissão,554
+2024-06-01,Transmissão,594
+2024-07-01,Transmissão,584
+2024-08-01,Transmissão,576
+2024-09-01,Transmissão,546
+2024-10-01,Transmissão,582
+2024-11-01,Transmissão,572
+2024-12-01,Transmissão,492
+2025-01-01,Transmissão,470
+2025-02-01,Transmissão,487
+2025-03-01,Transmissão,546
+2025-04-01,Transmissão,522
+2025-05-01,Transmissão,559
+2025-06-01,Transmissão,598
+2025-07-01,Transmissão,613
+2025-08-01,Transmissão,607
+2025-09-01,Transmissão,565
+2025-10-01,Transmissão,571
+2025-11-01,Transmissão,562
+2025-12-01,Transmissão,557
